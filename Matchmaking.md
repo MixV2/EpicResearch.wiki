@@ -1,5 +1,7 @@
 TODO, this is just for reference as of now
 
+`/api/game/v2/matchmakingservice/ticket/player/`id`
+
 matchmaking pools:
 ```
 EFortMatchmakingPool::Any
