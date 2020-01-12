@@ -1,2 +1,3 @@
 - [Home](https://github.com/MixV2/EpicResearch/wiki/Home)
 - [Authentication](https://github.com/MixV2/EpicResearch/wiki/Authentication)
+  - [Authentication Flow](https://github.com/MixV2/EpicResearch/wiki/Authentication-Flow)
