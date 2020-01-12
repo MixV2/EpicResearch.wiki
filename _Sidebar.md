@@ -1,2 +1,2 @@
-- [Home](#home)
-- [Authentication](#authentication)
+- [Home](https://github.com/MixV2/EpicResearch/wiki/Home)
+- [Authentication](https://github.com/MixV2/EpicResearch/wiki/Authentication)
