@@ -1,8 +1,8 @@
 Each service has an environment.
 
-Known environments:
 - Production
   - prod.ol.epicgames.com
+  - prod(num).ol.epicgames.com
 - Staging
   - stage.ol.epicgames.com
 - GameDev
