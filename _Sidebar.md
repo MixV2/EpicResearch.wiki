@@ -3,3 +3,4 @@
   - [Authentication Flow](https://github.com/MixV2/EpicResearch/wiki/Authentication-Flow)
 - [Services](https://github.com/MixV2/EpicResearch/wiki/Services)
   - [Account Public Service](https://github.com/MixV2/EpicResearch/wiki/Account-Public-Service)
+    - [Authentication](https://github.com/MixV2/EpicResearch/wiki/Authentication-with-Account-Public-Service)
