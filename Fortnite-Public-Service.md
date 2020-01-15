@@ -1,0 +1,1 @@
+The base URL for this service is `https://fortnite-public-service-prod11.ol.epicgames.com`.
